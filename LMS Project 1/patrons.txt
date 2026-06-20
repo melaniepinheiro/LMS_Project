@@ -1,0 +1,3 @@
+1234567,Joe Rogers,123 Holly Street,24.50
+7654321,Maria Lopez,456 Oak Avenue,12.00
+1111111,Sam Green,789 Pine Road,0.00
